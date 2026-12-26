@@ -1,0 +1,18 @@
+{
+  "name": "dev_admin",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Tests for dev_admin. They expect the dev_discord folder next to this one.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.mjs"
+  },
+  "devDependencies": {
+    "discord.js": "14.29.0",
+    "luaparse": "0.3.1",
+    "node-sql-parser": "5.4.0",
+    "undici": "6.29.2",
+    "wasmoon": "1.16.0",
+    "ws": "8.23.4"
+  }
+}
