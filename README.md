@@ -316,5 +316,4 @@ Ask everyone on staff to turn on two-factor authentication in Discord. Someone w
 | --- | --- | --- |
 | `dev_discord` | 1.2.0 | Setup, staff access, duty, tickets, applications and reports |
 | `dev_admin` | 0.3.0 | Staff panel with all tools, automatic duty, ban list, ban protection in test mode |
-| Tests in the game | | Still to do, see `docs/LIVE-TESTS.md` |
 | Ban Protection page | | Not built yet. It's needed to end test mode |
